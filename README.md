@@ -15,7 +15,6 @@
 
 ### 💼 Professional Experience
 - 🏢 **Younglimwon Softlab** | Core Technology R&D Center *(2026.01 ~ 2026.02, 2026.08 ~ Present)*
-- 
 ---
 
 ### 🚀 Personal Ventures
